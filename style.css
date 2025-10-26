@@ -1,0 +1,45 @@
+*{
+    margin: 0px;
+    background: blue;
+    height: 100%;
+}
+body{
+    background-color:white;
+    color: white;
+}
+.algo{
+    background:#aaa;
+    color: aliceblue;
+    margin:0px;
+    height: 82px;
+}
+input{
+    width: 130px;
+    background: white;
+    height: 50px;
+}
+button{
+    width: 85px;
+    height: 50px;
+}
+#cal{
+    background: green;
+    color: white;
+    padding: 10px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+#moy{
+    background: rgb(57, 87, 11);
+    padding: 15px;
+
+}
+#moj{
+    background: rgb(57, 87, 11);
+    padding: 15px;
+
+}
+#mon{
+    background: rgb(57, 87, 11);
+    padding: 15px;
+
+}
